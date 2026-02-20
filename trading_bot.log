@@ -1,0 +1,4 @@
+2026-02-20 20:32:58,787 - INFO - Placing MARKET order | BTCUSDT | BUY | Qty: 0.001 | Price: None
+2026-02-20 20:32:59,824 - ERROR - Binance API Error: API-key format invalid.
+2026-02-20 20:33:46,576 - INFO - Placing LIMIT order | BTCUSDT | BUY | Qty: 0.001 | Price: 30000.0
+2026-02-20 20:33:47,020 - ERROR - Binance API Error: API-key format invalid.
